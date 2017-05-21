@@ -9,4 +9,4 @@ Naming of milestones comes from this list https://en.wikipedia.org/wiki/List_of_
 
 # Usage
 
-Use 'make help' to get the latest usage instructions
+Use `make help` to get the latest usage instructions
