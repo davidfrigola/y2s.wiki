@@ -9,17 +9,4 @@ Naming of milestones comes from this list https://en.wikipedia.org/wiki/List_of_
 
 # Usage
 
-(To be extended)
-
-## Basic download usage
-Provide a file with the following format (multiple lines allowed)
-
-> youtube_url|filename
-
-
-Then run the `download.sh` with the filename as parameter.
-
-## Using the channelID feature
-
-TBD
-
+Use 'make help' to get the latest usage instructions
